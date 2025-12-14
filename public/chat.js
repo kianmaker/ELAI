@@ -31,7 +31,7 @@ async function sendMsg() {
 
 function addMessage(sender, text) {
   const box = document.getElementById("chatBox");
-  const displayName = sender === "AI" ? "Tourist Assistant" : sender;
+  const displayName = sender === "AI" ? "Clothing Assistant" : sender;
   box.innerHTML += `<p><b>${displayName}:</b> ${text}</p>`;
   box.scrollTop = box.scrollHeight;
 }
